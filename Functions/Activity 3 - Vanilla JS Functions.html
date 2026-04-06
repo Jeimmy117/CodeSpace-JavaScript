@@ -1,0 +1,49 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1>  Activity 3 - Vanilla JS Functions </h1>
+
+ 
+
+  <p>Write a JavaScript function that takes a number as a parameter and check the number is prime or not. </p>
+  
+  <p><strong>Note:</strong></p>
+ 
+ <p>Prime numbers are the numbers that are only divisible by themselves and 1, in other words, if we try to divide them by another number, the result is not a whole number.</p>
+ 
+ <p>So, if we divide the number by anything other than 1 or itself, we will get a remainder that is not zero.</p>
+  
+  <p> Negative numbers can not be prime. </p>
+  
+  <p> <strong>Important:</strong> </p>
+  
+  <p>Don’t forget to comment your code. </p>
+  
+  <p> <strong> Output: </strong> </p>
+  
+<p id="result1"></p>
+
+
+<script>
+let num = prompt ( " Type a number "); // to assign a value
+
+function prime(num) { // function + the value
+    if (num <= 1) return " This number isn't prime "; // less than 0 can’t be prime
+    for (let i = 2; i < num; i++) { // for loop for prime numbers
+        if (num % i === 0) return " This number isn't prime "; //if divisible by another number “false”
+    }
+    return " This number is prime "; // prime number
+}
+
+document.getElementById("result1").innerHTML = prime(num) ; // to call the function
+
+</script>
+
+</body>
+</html>

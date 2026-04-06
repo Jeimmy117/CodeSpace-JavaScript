@@ -1,0 +1,56 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1>  Activity 1 - Vanilla JS Arrays </h1>
+
+ 
+
+  <p>Write a JavaScript program to sum values of an array.</p>
+ 
+ 
+  <p> <strong> Test Data: </strong> </p>
+
+  <p>Sample Array:</p>
+  
+  <p>[1,2,3,4,5,6,7,8,9,10]</p>
+  
+  <p> <strong> Expected Output: </strong> </p>
+  
+  <p>The sum is 55. </p>
+  
+  <p> <strong>Important:</strong> </p>
+  
+  <p>Don’t forget to comment your code. </p>
+  
+  <p> <strong> Output: </strong> </p>
+  
+  <p id="result"></p>
+
+<script>
+// Lets create the array for the activity. 
+
+let array = [1 ,2 ,3 ,4 ,5 ,6 ,7 ,8 ,9 ,10];
+
+// now lets create a value to store the sum of the value in the previous array.
+
+let sum = 0 ;
+
+// now lets make a for loop to structure the activity.
+
+for (let i = 0; i < array.length; i++) 
+{ sum += array[i]; }
+
+// Use output.innerHTMLcomand to execute the program and add a comment before the sum to make it more appealing.
+
+document.getElementById("result").innerHTML +=  " The sum is: " + sum  + "<br>"; 
+
+</script>
+
+</body>
+</html>

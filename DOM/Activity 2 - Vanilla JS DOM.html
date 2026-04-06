@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Activity 2 - Vanilla JS DOM</title>
+		
+    </head> 
+    <body>
+        <h1> Volume of a Sphere Calculator</h1>
+        <form id="sphereForm" onsubmit="return calculateVolume();">
+		    <label for="radius">Radius:</label>
+			<input type="number" step="any" id="radius" required>
+			<input type="submit" value="Calculate Volume">
+		</form>
+		<p>Volume: <input type="number" id="volume" readonly></p>
+		
+	<script>
+	    function calculateVolume() {
+    
+
+    // Get the radius from the input field
+    let radius = document.getElementById("radius").value;
+
+    // Ensure the radius is a positive number
+    if (radius < 0) 
+        alert ("Please enter a positive number for the radius.");
+    
+	
+    // Calculate the volume using the formula V = (4/3) * π * r³
+    let volume = ((4 * ( radius * radius * radius)) * 3.14 / 3);
+
+    // Format the volume to four decimal places
+    volume = volume.toFixed(4);
+
+    // Display the volume in the output field
+    document.getElementById("volume").value = volume;
+
+    // Prevent form submission
+    return false;
+	}
+		</script>
+    </body>
+</html>

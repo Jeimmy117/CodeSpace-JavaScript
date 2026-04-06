@@ -1,0 +1,49 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1>  Activity 2 - Vanilla JS Functions </h1>
+
+ 
+
+  <p>Write a JavaScript function to calculate the factorial of a number (a non-negative integer n ). The function accepts the number as an argument.</p>
+  
+  <p><strong>Note:</strong></p>
+ 
+ <p>The factorial of a number is the product of all the integers from 1 to that number and it is represented by n!</p>
+ 
+ <p>For example, the factorial of 6! is 1*2*3*4*5*6 = 720.</p>
+  
+  <p> The factorial is not defined for negative numbers, and the factorial of zero is one, 0! = 1. </p>
+  
+  <p> <strong>Important:</strong> </p>
+  
+  <p>Don’t forget to comment your code. </p>
+  
+  <p> <strong> Output: </strong> </p>
+  
+<p id="result1"></p>
+
+
+<script>
+let num = prompt ( " Type a number "); // to assign a value
+
+function fact(num) { // function + number integrated
+    let result = 1; // assign a value to start the loop (0!)
+    for( let i = 2; i <= num; i++) { // for loop to increase the value
+        result *=i; // to make the multiplication of the loop
+    }
+    return result; // to continue the loop
+}
+
+document.getElementById("result1").innerHTML = fact(num) ; // to call the function
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1>  Activity 3 - Vanilla JS Arrays </h1>
+
+ 
+
+  <p>Write a JavaScript program that finds the maximum and minimum value on an array elements.</p>
+ 
+ 
+  <p> <strong> Test Data: </strong> </p>
+
+  <p>Sample Array:</p>
+  
+  <p>[25, 14, 56, 15, 36, 56, 77, 18, 29, 49]</p>
+  
+  <p> <strong> Expected Output: </strong> </p>
+  
+  <p>Original Array: [25, 14, 56, 15, 36,56, 77, 18, 29, 49]</p>
+  <p>Maximum value for the above array = 77 </p>
+  <p>Minimum value for the above array = 14 </p>
+  
+  <p> <strong>Important:</strong> </p>
+  
+  <p>Don’t forget to comment your code. </p>
+  
+  <p> <strong> Output: </strong> </p>
+  
+  <p id="result"></p>
+
+<script>
+// Lets create the array for the activity. 
+
+let array = [25, 14, 56, 15, 36,56, 77, 18, 29, 49];
+
+// now lets create the max an mim values to locate them in the array above.
+
+let max = array[0];
+let min = array[0];
+
+// now lets make a for loop to structure the activity.
+
+for (let i = 0; i < array.length; i++) {
+// if else statement to structure the program and how max and min should react inside the array.
+if (array[i] > max) {
+max = array[i]
+}
+else if (array[i] < min) {
+ min = array[i]
+}
+}
+// document.getElementById to display the results of the values + comments.
+document.getElementById("result").innerHTML += " The values of the array are the following: " + "<br>"; 
+document.getElementById("result").innerHTML += " Maximum value: " + max + "<br>";
+document.getElementById("result").innerHTML += " Minimum value: " + min + "<br>";
+</script>
+
+</body>
+</html>

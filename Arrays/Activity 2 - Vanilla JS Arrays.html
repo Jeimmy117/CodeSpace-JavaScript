@@ -1,0 +1,60 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1>  Activity 2 - Vanilla JS Arrays </h1>
+
+ 
+
+  <p>Write a JavaScript program to calculate the average value of an array elements.</p>
+ 
+ 
+  <p> <strong> Test Data: </strong> </p>
+
+  <p>Sample Array:</p>
+  
+  <p>[20, 30, 25, 35, -16, 60, -100]</p>
+  
+  <p> <strong> Expected Output: </strong> </p>
+  
+  <p>Average value of the array elements is : 7.7. </p>
+  
+  <p> <strong>Important:</strong> </p>
+  
+  <p>Don’t forget to comment your code. </p>
+  
+  <p> <strong> Output: </strong> </p>
+  
+  <p id="result"></p>
+
+<script>
+// Lets create the array for the activity. 
+
+let array = [20, 30, 25, 35, -16, 60, -100];
+
+// now lets create a value to store the sum of the value in the previous array.
+
+let sum = 0 ;
+
+// now lets make a for loop to structure the activity.
+
+for (let i = 0; i < array.length; i++) 
+{ sum += array[i]; }
+
+// We need to add a new value to store the average (divide the sum of the contents of the array and the total value inside the array).
+
+let avg = sum / array.length; 
+
+// Use output.innerHTMLcomand to execute the program and add a comment before the sum to make it more appealing.
+
+document.getElementById("result").innerHTML +=  " The average value of the array is: " + avg + "<br>"; 
+
+</script>
+
+</body>
+</html>

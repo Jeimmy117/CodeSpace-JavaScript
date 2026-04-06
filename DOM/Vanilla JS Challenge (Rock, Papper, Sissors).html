@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <div>
+	<h1 style = "text-aling : center;"> Vanilla JS Challange ( Super Dupper Game ) </h1>
+	</div>
+    <h3>Rock, Paper, Scissors</h3>
+    <div>
+        <button onclick="playGame('rock')">Rock</button>
+        <button onclick="playGame('paper')">Paper</button>
+        <button onclick="playGame('scissors')">Scissors</button>
+    </div>
+    <div id="result"></div>
+    <div id="score"></div>
+    <script>
+	// Array for the to incorporate the values.
+	let options = ["rock", "paper", "scissors"];
+	// Starting possition into the array.
+let scorePlayer = 0;
+let scoreComputer = 0;
+// funtion to randomize the computers choice.
+function getComputerChoice() {
+    let random = options[Math.floor(Math.random() * options.length)];
+    return random;
+}
+// funtion to randomize the players choice.
+function playRound(playerSelection) {
+    let computerSelection = getComputerChoice();
+    let result = "";
+// If else for the scores + winnig and loosing conditions.
+    if (playerSelection === computerSelection) {
+        result = "It's a draw!";
+    } else if (
+        (playerSelection === 'rock' && computerSelection === 'scissors') ||
+        (playerSelection === 'paper' && computerSelection === 'rock') ||
+        (playerSelection === 'scissors' && computerSelection === 'paper')
+    ) {
+        result = "You win!";
+        scorePlayer++;
+    } else {
+        result = "You lose!";
+        scoreComputer++;
+    }
+// document.getElemenById to display the results 
+    document.getElementById("result").innerText = `Computer chose ${computerSelection}. ${result}`;
+    document.getElementById("score").innerText = `Player: ${scorePlayer} - Computer: ${scoreComputer}`;
+}
+// Calling the functions
+function playGame(playerSelection) {
+    playRound(playerSelection);
+}
+
+	</script>
+</body>
+</html>

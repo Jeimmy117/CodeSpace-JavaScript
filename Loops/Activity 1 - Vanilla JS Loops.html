@@ -1,0 +1,39 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1> Activity 1 - Vanilla JS Loops </h1>
+
+ 
+
+  <p>Write a JavaScript program that will iterate from 0 to 15. For each iteration, it will check if the current number is odd or even, and display a message to the screen.</p>
+ 
+ 
+  <p> Expected OutPut: </p>
+
+  <p> "0 Is even"</p>
+  <p> "1 Is odd"</p>
+  <p> "2 Is even"</p>
+  
+  <div id="output"></div>
+
+<script>
+let n = 15;
+let output = document.getElementById("output"); 
+
+for (let i = 0; i <= n; i++) {
+if (i % 2 == 0) { 
+output.innerHTML += i + " is even.<br>";
+} else { 
+output.innerHTML += i + " is odd.<br>"; 
+} 
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <h1>Rock, Paper, Scissors</h1>
+    <div>
+        <button onclick="playGame('rock')">Rock</button>
+        <button onclick="playGame('paper')">Paper</button>
+        <button onclick="playGame('scissors')">Scissors</button>
+    </div>
+    <div id="result"></div>
+    <div id="score"></div>
+    <script>
+	const options = ["rock", "paper", "scissors"];
+let scorePlayer = 0;
+let scoreComputer = 0;
+
+function getComputerChoice() {
+    const random = options[Math.floor(Math.random() * options.length)];
+    return random;
+}
+
+function playRound(playerSelection) {
+    const computerSelection = getComputerChoice();
+    let result = "";
+
+    if (playerSelection === computerSelection) {
+        result = "It's a draw!";
+    } else if (
+        (playerSelection === 'rock' && computerSelection === 'scissors') ||
+        (playerSelection === 'paper' && computerSelection === 'rock') ||
+        (playerSelection === 'scissors' && computerSelection === 'paper')
+    ) {
+        result = "You win!";
+        scorePlayer++;
+    } else {
+        result = "You lose!";
+        scoreComputer++;
+    }
+
+    document.getElementById("result").innerText = `Computer chose ${computerSelection}. ${result}`;
+    document.getElementById("score").innerText = `Player: ${scorePlayer} - Computer: ${scoreComputer}`;
+}
+
+function playGame(playerSelection) {
+    playRound(playerSelection);
+}
+
+	</script>
+</body>
+</html>

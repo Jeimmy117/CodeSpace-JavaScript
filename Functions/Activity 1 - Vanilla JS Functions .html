@@ -1,0 +1,62 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1>  Activity 1 - Vanilla JS Functions </h1>
+
+ 
+
+  <p>Write tw JavaScript functions to:</p>
+  <p>- show the array content</p>
+  <p>- find the max value in the array</p>
+ 
+
+  <p>Sample Array: [10, 2, 3, 4, 7]</p>
+  
+  
+  <p> <strong> Expected Output: </strong> </p>
+  
+  <p>The content of the array is: [10, 2, 3, ,4 ,7]</p>
+  <p>Maximum value for the above array is: 10 </p>
+  
+  
+  <p> <strong>Important:</strong> </p>
+  
+  <p>Don’t forget to comment your code. </p>
+  
+  <p> <strong> Output: </strong> </p>
+  
+<p id="result1"></p>
+<p id="result2"></p>
+<p id="result3"></p>
+<p id="result4"></p>
+
+<script>
+let array = [10, 2, 3, 4, 7];
+let max = array[0];
+
+function show() {
+document.getElementById("result1").innerHTML = "The content of the array is: " + array ; 
+}
+
+function maxf() {
+for (let i = 0; i < array.length; i++) {
+if (array[i] > max) {
+max = array[i];
+}
+}
+document.getElementById("result2").innerHTML = " The maximum value of the array is: " + max ;
+}
+
+document.getElementById("result3").innerHTML = show()  ; 
+document.getElementById("result4").innerHTML = maxf()  ; 
+
+</script>
+
+</body>
+</html>

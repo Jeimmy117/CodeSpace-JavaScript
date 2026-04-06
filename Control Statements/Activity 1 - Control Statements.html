@@ -1,0 +1,54 @@
+<!DOCTYPE HTML>
+<html>
+
+<body>
+
+ <script>
+  // Let's structure the activity in the HTML first
+ </script>
+
+  <h1> Activity 1 - Control Statements </h1>
+
+ 
+
+  <p>Write a JavaScript program that accepts three numbers and prints "All numbers are equal" if all three numbers are equal, "All numbers are different" if all three numbers are different and "Neither all are equal or different" otherwise.</p>
+  <p>Test Data: </p>
+  <p> Input first number: 2 </p>
+  <p> Input second number: 3 </p>
+  <p> Input third number: 4  </p>
+ 
+  <p> Expected OutPut: </p>
+
+  <p> All numbers are different</p>
+
+  <p> Output:</p>
+
+
+ <p id="result"></p>
+ 
+
+
+  <script>
+let number1 = prompt ("Type your first number");
+
+let number2 = prompt ("Type your second number");
+
+let number3 = prompt (" Type your third number");
+
+if (( number1 == number2) && (number2 == number3)) {
+document.getElementById("result").innerHTML = ("All numbers are equal.")
+}
+else if (( number1 != number2 ) && ( number2 != number3) && ( number3 != number1)) {
+document.getElementById("result").innerHTML = ("All numbers are different.")
+}
+else { 
+document.getElementById("result").innerHTML = ("The numbers are neither equal or different.")
+}
+
+  </script>
+
+ 
+
+</body>
+
+</html>
